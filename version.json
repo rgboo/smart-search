@@ -1,0 +1,7 @@
+{
+  "name": "Smart Search",
+  "version": "v1.2.3",
+  "platform": "Windows Setup",
+  "asset": "SmartSearch-Setup.exe",
+  "sha256": "439bb39a69bc45303fb0d8da3a997064d47a7b4b1bacb9ab9355f438ab06227a"
+}
